@@ -31,9 +31,9 @@
 		"globals": "^17.15.0"
 	},
 	"dependencies": {
-		"@trenskow/print": "^0.1.90",
-		"isvalid": "^5.0.33",
-		"keyd": "^2.1.86",
-		"puqeue": "^1.1.46"
+		"@trenskow/print": "^0.1.91",
+		"isvalid": "^5.0.35",
+		"keyd": "^2.1.87",
+		"puqeue": "^1.1.47"
 	}
 }
